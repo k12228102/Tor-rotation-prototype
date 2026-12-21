@@ -1,5 +1,5 @@
 # Tor-rotation-prototype
-Here is the source code of the Tor rotation prototype.
+(please look at this as code)
 here are some instructions on how to use this prototype, onion_connect_test.py is a tool to test connection, integration_test.py is for testing if everything is running correctly.
 HowTo use the code:
 prerequisites: 
