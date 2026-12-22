@@ -36,7 +36,7 @@ IF you wish to run a web page using the rotator:
 
 1a- start a local HTTP server: python3 -m http.server 8080 --bind 127.0.0.1
 
-2a- in a second terminal do step 2 and run: python3 rotator.py \ --interval 120 \ --overlap 30 \ --prepublish 60 \ --await-publication
+2a- in a second terminal do step 2 and run: python3 rotator.py  --interval 120  --overlap 30  --prepublish 60  --await-publication
 
 3a- in a third terminal do step 2 and run: python3 client_get_onion.py
 
